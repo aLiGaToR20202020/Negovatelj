@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upitnik</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 50px auto;
+      max-width: 500px;
+      padding: 20px;
+      background: #f2f2f2;
+      border-radius: 10px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+    }
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <h2>Upitnik</h2>
+  <form action="/posalji" method="POST">
+    <label>Vaša visina (cm):</label>
+    <input type="text" name="visina" required />
+
+    <label>Vaša težina (kg):</label>
+    <input type="text" name="tezina" required />
+
+    <label>Datum rođenja:</label>
+    <input type="date" name="datum_rodjenja" required />
+
+    <label>Mesto prebivališta:</label>
+    <input type="text" name="mesto" required />
+
+    <label>Da li ste pušač?</label>
+    <select name="pusac" required>
+      <option value="">Izaberite...</option>
+      <option value="Da">Da</option>
+      <option value="Ne">Ne</option>
+    </select>
+
+    <button type="submit">Pošalji</button>
+  </form>
+</body>
+</html>
